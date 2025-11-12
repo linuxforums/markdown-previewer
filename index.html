@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown Previewer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.2.0/github-markdown.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Markdown Previewer</h1>
+            <p class="subtitle">Write markdown and see live preview</p>
+        </header>
+        
+        <div class="main-content">
+            <div class="editor-section">
+                <div class="section-header">
+                    <h2>Editor</h2>
+                    <div class="button-group">
+                        <button id="clearBtn" class="btn btn-secondary">Clear</button>
+                        <button id="exampleBtn" class="btn btn-secondary">Load Example</button>
+                    </div>
+                </div>
+                <textarea id="editor" placeholder="# Start writing your markdown here..."></textarea>
+            </div>
+            
+            <div class="preview-section">
+                <div class="section-header">
+                    <h2>Preview</h2>
+                    <div class="button-group">
+                        <button id="exportBtn" class="btn btn-secondary">Export HTML</button>
+                        <button id="copyBtn" class="btn btn-secondary">Copy HTML</button>
+                    </div>
+                </div>
+                <div id="preview" class="markdown-body"></div>
+            </div>
+        </div>
+        
+        <div class="status-bar">
+            <span id="statusText" class="status-text">Ready</span>
+            <span id="wordCount" class="word-count">0 words</span>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
